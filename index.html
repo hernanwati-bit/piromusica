@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Piromúsica — Fuego, Ritmo y Luz</title>
+  <meta name="description" content="Piromúsica combina música y pirotecnia en experiencias visuales y sonoras únicas. Shows, playlists y producción audiovisual.">
+  <link rel="icon" href="https://cdn-icons-png.flaticon.com/512/727/727240.png" />
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: radial-gradient(circle at 50% 20%, #0b0b0d 0%, #000 100%);
+      color: #fff;
+      overflow-x: hidden;
+    }
+    header {
+      text-align: center;
+      padding: 100px 20px 60px;
+      background: linear-gradient(180deg, rgba(255, 81, 0, 0.15), transparent 60%);
+    }
+    h1 {
+      font-size: clamp(2rem, 8vw, 4rem);
+      font-weight: 700;
+      letter-spacing: -1px;
+      color: #ff6400;
+      text-shadow: 0 0 15px rgba(255,100,0,0.6);
+    }
+    p.lead {
+      font-size: 1.2rem;
+      opacity: 0.9;
+      max-width: 700px;
+      margin: 10px auto 0;
+      line-height: 1.6;
+    }
+    section {
+      max-width: 900px;
+      margin: 60px auto;
+      padding: 0 20px;
+      text-align: center;
+    }
+    .features {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 20px;
+      margin-top: 40px;
+    }
+    .card {
+      background: rgba(255,255,255,0.05);
+      border: 1px solid rgba(255,255,255,0.1);
+      border-radius: 14px;
+      padding: 20px;
+      backdrop-filter: blur(4px);
+      transition: transform .2s ease, box-shadow .2s ease;
+    }
+    .card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 0 20px rgba(255,100,0,0.2);
+    }
+    .card h3 {
+      color: #ff6400;
+      margin-bottom: 10px;
+      font-size: 1.3rem;
+    }
+    .cta {
+      display: inline-block;
+      background: linear-gradient(90deg, #ff6400, #ff2a00);
+      color: white;
+      padding: 12px 24px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 600;
+      margin-top: 40px;
+      transition: background .2s ease;
+    }
+    .cta:hover {
+      background: linear-gradient(90deg, #ff7a18, #ff3d81);
+    }
+    footer {
+      text-align: center;
+      padding: 50px 20px;
+      font-size: 0.9rem;
+      color: #aaa;
+      border-top: 1px solid rgba(255,255,255,0.1);
+    }
+    @keyframes pulse {
+      0% { text-shadow: 0 0 5px rgba(255,100,0,0.3); }
+      50% { text-shadow: 0 0 25px rgba(255,100,0,1); }
+      100% { text-shadow: 0 0 5px rgba(255,100,0,0.3); }
+    }
+    h1 { animation: pulse 2.5s infinite; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Piromúsica</h1>
+    <p class="lead">Fuego, ritmo y luz: experiencias que combinan sonido y espectáculo visual.  
+    Producción musical para shows, eventos y proyectos audiovisuales.</p>
+  </header>
+
+  <section>
+    <h2>Lo que hacemos</h2>
+    <div class="features">
+      <div class="card">
+        <h3>🎆 Shows en vivo</h3>
+        <p>Diseñamos espectáculos piromusicales sincronizados con precisión, uniendo música y fuegos artificiales.</p>
+      </div>
+      <div class="card">
+        <h3>🎧 Producción musical</h3>
+        <p>Composición original, mezcla y masterización de bandas sonoras adaptadas a cada evento.</p>
+      </div>
+      <div class="card">
+        <h3>📀 Playlists temáticas</h3>
+        <p>Curamos playlists con energía, ritmo y emociones, listas para acompañar tus momentos más intensos.</p>
+      </div>
+      <div class="card">
+        <h3>🌎 Eventos internacionales</h3>
+        <p>Trabajamos con productoras y festivales en distintas partes del mundo, aportando nuestra estética sonora.</p>
+      </div>
+    </div>
+    <a href="mailto:contacto@piromusica.com" class="cta">Contactanos</a>
+  </section>
+
+  <footer>
+    © 2025 Piromúsica — Creado con ❤️ y fuego.
+  </footer>
+</body>
+</html>
